@@ -5,7 +5,7 @@ import ThreeHero from "@/components/ThreeHero";
 import JobCard from "@/components/JobCard";
 
 export default async function Home() {
-  let jobs = [];
+  let jobs: Awaited<ReturnType<typeof getJobs>> = [];
   try { jobs = await getJobs({ limit: 4 }); } catch {}
   return (<main>
     <nav className="nav shell"><Link href="/" className="brand"><span className="brand-mark">J</span><span>JOBORA</span></Link><div className="nav-links"><Link href="/jobs">Find Jobs</Link><Link href="/jobs?remote=true">Remote Jobs</Link><Link href="/companies">Companies</Link><Link href="/career-guide">Career Guide</Link></div><Link href="/jobs" className="sign-in">Find a job</Link></nav>
