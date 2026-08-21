@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { ArrowUpRight, MapPin, Radio, WalletCards } from "lucide-react";
+import type { Job } from "@/lib/jobs";
+export default function JobCard({ job }: { job: Job }) { return (<article className="job-card"><div className="job-source"><Radio size={13}/> {job.source}</div><h3>{job.title}</h3><div className="company">{job.company}</div><div className="meta"><span><MapPin size={14}/>{job.location}</span><span>{job.jobType}</span>{job.salary && <span><WalletCards size={14}/>{job.salary}</span>}</div><div className="card-bottom"><span className="live-badge">LIVE SOURCE</span><Link href={`/jobs/${encodeURIComponent(job.slug)}`}>View & Apply <ArrowUpRight size={14}/></Link></div></article>); }

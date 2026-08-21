@@ -1,0 +1,1 @@
+export default function Privacy() { return <main><section className="simple-page shell"><div className="eyebrow">PRIVACY</div><h1>Privacy Policy</h1><p>This starter includes a placeholder policy page. Replace it with a legally reviewed policy covering analytics, ads, cookies, saved jobs, accounts and third-party job providers before launch.</p></section></main>; }

@@ -1,0 +1,1 @@
+export default function Contact() { return <main><section className="simple-page shell"><div className="eyebrow">CONTACT</div><h1>Contact Jobora</h1><p>Add your support or business email in production before launch.</p></section></main>; }

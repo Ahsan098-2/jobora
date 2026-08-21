@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Saved() { return <main><nav className="nav shell"><Link href="/" className="brand"><span className="brand-mark">J</span><span>JOBORA</span></Link></nav><section className="simple-page shell"><h1>Saved jobs</h1><p>Candidate accounts and saved-job persistence are the next backend layer.</p><Link href="/jobs" className="primary-link">Find jobs</Link></section></main>; }

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function About() { return <main><section className="simple-page shell"><div className="eyebrow">ABOUT JOBORA</div><h1>Live opportunities. Clear sources. Direct applications.</h1><p>Jobora is designed as a transparent job discovery layer. Listings come from connected job sources and application buttons lead to the original destination.</p><Link href="/jobs" className="primary-link">Browse jobs</Link></section></main>; }
